@@ -34,6 +34,7 @@ movie-recommender/
 ├── app.py  
 ├── build.py  
 ├── requirements.txt  
+├── images/ (image.png, image-1.png)
 ├── .gitignore  
 ├── .env.example  
 ```

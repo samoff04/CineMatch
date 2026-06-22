@@ -23,6 +23,11 @@ Python, Pandas, NumPy, Scikit-learn, FastAPI, Streamlit, Requests, python-dotenv
 
 ---
 
+## Download dataset from Kaggle:
+https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata
+
+---
+
 ## Project Structure
 ```
 movie-recommender/  

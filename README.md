@@ -17,6 +17,13 @@ A production-style movie recommendation system built using Machine Learning (TF-
 
 ---
 
+## Overview
+
+![alt text](images/image.png)
+![alt text](images/image-1.png)
+
+---
+
 ## Tech Stack
 
 Python, Pandas, NumPy, Scikit-learn, FastAPI, Streamlit, Requests, python-dotenv
@@ -43,13 +50,6 @@ movie-recommender/
 ├── .gitignore  
 ├── .env.example  
 ```
----
-
-## Overview
-
-![alt text](images/image.png)
-![alt text](images/image-1.png)
-
 ---
 
 ## Installation
@@ -117,7 +117,6 @@ GET /recommend/{movie} → returns top 5 similar movies
 - Deep learning embeddings (BERT / Transformers)  
 - Hybrid recommendation system (content + popularity + ratings)  
 - Docker containerization  
-- Cloud deployment (AWS / Render)  
 - Real-time caching using Redis  
 - Advanced search with autocomplete  
 - Netflix-style UI using React  
